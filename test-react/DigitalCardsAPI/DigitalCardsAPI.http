@@ -1,0 +1,6 @@
+@DigitalCardsAPI_HostAddress = http://localhost:5287
+
+GET {{DigitalCardsAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
